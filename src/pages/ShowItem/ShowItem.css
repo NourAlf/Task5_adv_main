@@ -1,0 +1,33 @@
+.label-title{
+font-size: 60px !important;
+}
+.label-value{
+font-size: 40px !important;
+color: #8080808C !important;
+}
+.align{
+    text-align: left;
+}
+@media (min-width: 992px) {   
+.label-title{
+font-size: 50px !important;
+}
+.label-value{
+font-size: 30px !important;
+color: #8080808C !important;
+}
+.align{
+    text-align: center;
+}
+
+}
+
+@media (max-width: 768px) {   
+.label-title{
+font-size: 30px !important;
+}
+.label-value{
+font-size: 20px !important;
+
+}
+}

@@ -1,0 +1,31 @@
+.logo{
+    width:151px !important;
+    margin-bottom:42px !important;
+}
+.title{
+
+font-size: 22px !important;
+
+}
+.des{
+
+font-weight: 400 !important;
+  margin-bottom:50px !important;
+color: #6C6C6C;
+
+
+
+}
+.btn-14{
+    font-size: 14px !important;
+}
+.shadow-custom{
+    box-shadow: 2px 5px 10px 0px #0000001A !important;
+    border-radius: 20px !important;
+      padding: 41px 30px !important;
+
+}
+.btn-color{
+    color: #FEAF00 !important;
+    
+}

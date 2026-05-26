@@ -1,0 +1,24 @@
+.form-control:focus {
+  box-shadow: 0 0 0 0 white !important;
+  border: 1px solid #dee2e6 !important;
+}
+
+.form-control {
+  background-color: white !important;
+  border-radius: 4px !important;
+}
+
+.form-control::placeholder {
+  color: #CDCDCD !important;
+  font-weight: 400 !important;
+  font-size: 12px !important;
+
+}
+
+.label {
+  color: #6C6C6C !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+
+
+}

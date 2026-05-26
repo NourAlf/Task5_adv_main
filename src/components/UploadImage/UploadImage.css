@@ -1,0 +1,54 @@
+
+
+
+/* تنسيق العنوان (Label) */
+.upload-label {
+
+
+font-size: 14px !important;
+
+
+}
+
+/* تنسيق الصندوق الرئيسي */
+.upload-box {
+  min-height: 120px; /* الارتفاع الأدنى */
+  width: 100%;
+  cursor: pointer;
+  border: 2px dashed #384EB74D; /* اللون البرتقالي المقطع */
+  border-radius: 10px;
+  background-color: #F9F9F9;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+}
+
+/* تأثير عند تمرير الماوس (اختياري لجمالية أكثر) */
+.upload-box:hover {
+  background-color: #f0f0f0;
+   border: 2px dashed #FEAF00;
+}
+
+/* تنسيق الصورة المعروضة */
+.preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* تنسيق نص الـ Upload */
+.upload-text {
+  color: #FEAF00;
+}
+
+.label-signup {
+  font-size: 14px; 
+  color: #6C6C6C; 
+/
+}
+
+
+
+.label-dashboard {
+  font-size: 32px ; 
+color:'#6C6C6C'  
+}
